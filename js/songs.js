@@ -283,9 +283,8 @@ const SONGS = [
     jacket: { pattern: "chevron", text: "SOCIAL", image: "assets/jackets/social-media.png" },
     detail: {
       info: [
-        ["Discord", "@etangaming123"],
-        ["Bluesky", "@bsky.etangaming.xyz"],
-        ["Everywhere else", "@etangaming123"],
+        ["Main handle", "@etangaming123"],
+        ["Alternative", "@etangamingxyz"],
         ["Upload schedule", "Cooked"],
       ],
       body: ["when i post the maimai"],
@@ -293,8 +292,6 @@ const SONGS = [
         { label: "YouTube", href: "https://youtube.com/@etangaming123" },
         { label: "TikTok", href: "https://tiktok.com/@etangaming123" },
         { label: "Instagram", href: "https://instagram.com/etangamingxyz" },
-        { label: "Twitter", href: "https://twitter.com/etangaming123" },
-        { label: "Bluesky", href: "https://bsky.app/profile/bsky.etangaming.xyz" },
       ],
       blocks: [],
     },

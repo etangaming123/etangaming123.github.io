@@ -4,7 +4,7 @@
   if (!el) return;
   const q = new URLSearchParams(location.search);
   const from = (q.get('from') || '').toLowerCase();
-  const platforms = ['discord', 'youtube', 'github', 'instagram', 'bluesky', 'steam', 'roblox', 'osu', 'guilded', 'twitter', 'monkeytype', 'ollama', 'raycast', 'tiktok'];
+  const platforms = ['discord', 'youtube', 'github', 'instagram', 'bluesky', 'steam', 'roblox', 'osu', 'monkeytype', 'ollama', 'raycast', 'tiktok'];
 
   let text = '';
   if (q.get('qr') === 'true') text = 'Did you like my qr code? :P';
