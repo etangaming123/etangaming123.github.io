@@ -297,6 +297,36 @@ const SONGS = [
     },
   },
   {
+    id: "pgp",
+    title: "PGP key",
+    sub: "Encrypt me something, or something",
+    chips: ["encryption", "verification", "scary"],
+    a: "#57E1E6",
+    b: "#DDAACC",
+    ink: "#57E1E6",
+    jacket: { pattern: "grid", text: "PGP" },
+    detail: {
+      info: [
+        ["User ID", "etan <me@etangaming.xyz>"],
+        ["Key", "RSA 3072"],
+        ["Created", "2026-12-06"],
+        ["Expires", "2029-12-05"],
+        ["Fingerprint", "258F 7570 6880 0084 CF03  4EFA 093A 098A 735E 51BF"],
+      ],
+      body: ["Use this to encrypt mail to me or check something was actually signed by me. Compare the fingerprint before trusting it."],
+      links: [
+        { label: "Download pgp.asc", href: "pgp.asc" },
+      ],
+      blocks: [
+        {
+          type: "code",
+          text: "-----BEGIN PGP PUBLIC KEY BLOCK-----\n\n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\npi9pC2K4jpcl\n=Er+v\n-----END PGP PUBLIC KEY BLOCK-----",
+          caption: "pgp.asc",
+        },
+      ],
+    },
+  },
+  {
     id: "messages",
     title: "Messages",
     sub: "You've got mail!",
